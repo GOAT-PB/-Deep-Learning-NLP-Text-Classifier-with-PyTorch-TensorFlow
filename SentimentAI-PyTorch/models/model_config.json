@@ -1,0 +1,36 @@
+{
+  "input_dim": 10000,
+  "hidden_dims": [
+    256,
+    128,
+    64
+  ],
+  "dropouts": [
+    0.3,
+    0.3,
+    0.2
+  ],
+  "num_classes": 2,
+  "trainable_parameters": 2602434,
+  "seed": 42,
+  "tfidf": {
+    "max_features": 10000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 5,
+    "max_df": 0.95,
+    "sublinear_tf": true
+  },
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "max_epochs": 30,
+    "patience": 5,
+    "weight_decay": 0.0001,
+    "optimizer": "AdamW",
+    "scheduler": "ReduceLROnPlateau",
+    "torch_version": "2.14.1"
+  }
+}

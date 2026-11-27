@@ -1,0 +1,72 @@
+{
+  "dataset": {
+    "source": "IMDb 50k reviews CSV copy (no official split; derived from Maas et al., 2011)",
+    "official_test_split": false,
+    "pool_rows_raw": 50000,
+    "pool_empty_removed": 0,
+    "pool_duplicates_removed": 423,
+    "split_sizes": {
+      "train": 39661,
+      "val": 4958,
+      "test": 4958
+    },
+    "cross_split_duplicates": {
+      "train&val": 0,
+      "train&test": 0,
+      "val&test": 0
+    }
+  },
+  "training": {
+    "best_epoch": 1,
+    "best_val_loss": 0.24882205736497662,
+    "epochs_run": 6,
+    "stop_reason": "early stopping: no val_loss improvement for 5 epochs",
+    "device": "cpu"
+  },
+  "test": {
+    "loss": 0.24068052781210064,
+    "accuracy": 0.9011698265429609,
+    "precision": 0.9090909090909091,
+    "recall": 0.8922829581993569,
+    "f1": 0.9006085192697769,
+    "roc_auc": 0.9652241691292293,
+    "confusion_matrix": [
+      [
+        2248,
+        222
+      ],
+      [
+        268,
+        2220
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.8934817170111288,
+        "recall": 0.9101214574898785,
+        "f1-score": 0.9017248295226634,
+        "support": 2470.0
+      },
+      "positive": {
+        "precision": 0.9090909090909091,
+        "recall": 0.8922829581993569,
+        "f1-score": 0.9006085192697769,
+        "support": 2488.0
+      },
+      "accuracy": 0.9011698265429609,
+      "macro avg": {
+        "precision": 0.9012863130510189,
+        "recall": 0.9012022078446177,
+        "f1-score": 0.9011666743962201,
+        "support": 4958.0
+      },
+      "weighted avg": {
+        "precision": 0.9013146476070331,
+        "recall": 0.9011698265429609,
+        "f1-score": 0.9011646480161727,
+        "support": 4958.0
+      }
+    },
+    "n_samples": 4958
+  }
+}
